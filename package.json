@@ -1,0 +1,10 @@
+{
+  "name": "prompt-to-tested-code",
+  "private": true,
+  "type": "module",
+  "description": "Workshop starter project. No dependencies: Node.js runs the TypeScript directly.",
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "start": "node tools/show.ts"
+  }
+}

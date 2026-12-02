@@ -1,0 +1,5 @@
+{
+  "name": "Prompt to Tested Code workshop",
+  "settings": "{\"settings\":\"{\\n  \\\"editor.fontSize\\\": 16,\\n  \\\"terminal.integrated.fontSize\\\": 16,\\n  \\\"workbench.startupEditor\\\": \\\"none\\\",\\n  \\\"editor.minimap.enabled\\\": false,\\n  \\\"workbench.colorTheme\\\": \\\"Default Light Modern\\\"\\n}\"}",
+  "extensions": "[]"
+}

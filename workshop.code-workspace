@@ -1,0 +1,20 @@
+{
+  "folders": [{ "path": "." }],
+  "settings": {
+    "terminal.integrated.env.windows": {
+      "PATH": "${workspaceFolder}\\.tools\\node;${workspaceFolder}\\.tools\\git\\cmd;${env:PATH}"
+    },
+    "terminal.integrated.env.osx": {
+      "PATH": "${workspaceFolder}/.tools/node/bin:${env:PATH}"
+    },
+    "terminal.integrated.env.linux": {
+      "PATH": "${workspaceFolder}/.tools/node/bin:${env:PATH}"
+    },
+    "files.exclude": { ".tools": true, "backups": true },
+    "search.exclude": { ".tools": true, "backups": true },
+    "editor.fontSize": 16,
+    "terminal.integrated.fontSize": 16,
+    "markdown.preview.fontSize": 16,
+    "git.openRepositoryInParentFolders": "never"
+  }
+}
